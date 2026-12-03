@@ -1,21 +1,5 @@
 [
   {
-    "id": "f433c3cfc1d358058a8739a6",
-    "title": "Fanshawe Hacks",
-    "organizer": "club",
-    "url": "https://fanshawe-hacks.devpost.com",
-    "start": "2026-11-25",
-    "deadline": "2026-12-03",
-    "prize": "$0",
-    "themes": [
-      "Machine Learning/AI"
-    ],
-    "format": "online",
-    "source": "Devpost",
-    "open_state": "open",
-    "registrations_count": 14
-  },
-  {
     "id": "968853e5b86afc30da17bb74",
     "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
     "organizer": "Open Health AI Collective",
@@ -31,7 +15,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 491
+    "registrations_count": 529
   },
   {
     "id": "38d4457b35b61507367959f5",
@@ -49,7 +33,25 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 186
+    "registrations_count": 205
+  },
+  {
+    "id": "193abe8a96a92f96cbbaabf9",
+    "title": "Dev Winter of Creativity",
+    "organizer": "Hackspire AI",
+    "url": "https://devwoc.devpost.com",
+    "start": "2026-12-02",
+    "deadline": "2026-12-04",
+    "prize": "$0",
+    "themes": [
+      "Enterprise",
+      "Low/No Code",
+      "Productivity"
+    ],
+    "format": "online",
+    "source": "Devpost",
+    "open_state": "open",
+    "registrations_count": 21
   },
   {
     "id": "e62d597538053b8e049cfb0b",
@@ -67,7 +69,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 22894
+    "registrations_count": 23134
   },
   {
     "id": "8d331de0016a62dae95c8f91",
@@ -84,7 +86,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 862
+    "registrations_count": 900
   },
   {
     "id": "ec56336d2dab5fc633fd11dd",
@@ -100,7 +102,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 6
+    "registrations_count": 10
   },
   {
     "id": "b85fa32417f227d6a3ad54b7",
@@ -118,7 +120,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 3094
+    "registrations_count": 3234
   },
   {
     "id": "86e2ffb7ccaee0e7d39d9f5c",
@@ -136,7 +138,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 787
+    "registrations_count": 821
   },
   {
     "id": "ac4d615ed582a4acc2178483",
@@ -154,7 +156,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 41
+    "registrations_count": 46
   },
   {
     "id": "d8a189fdd65667bca286560a",
@@ -172,25 +174,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 312
-  },
-  {
-    "id": "193abe8a96a92f96cbbaabf9",
-    "title": "Dev Winter of Creativity",
-    "organizer": "Hackspire AI",
-    "url": "https://devwoc.devpost.com",
-    "start": "2026-12-02",
-    "deadline": "2026-12-08",
-    "prize": "$0",
-    "themes": [
-      "Enterprise",
-      "Low/No Code",
-      "Productivity"
-    ],
-    "format": "online",
-    "source": "Devpost",
-    "open_state": "open",
-    "registrations_count": 2
+    "registrations_count": 410
   },
   {
     "id": "b71b3316663cfecc191cdb32",
@@ -207,7 +191,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 3845
+    "registrations_count": 4070
   },
   {
     "id": "9da1180664daa89d872ad122",
@@ -225,7 +209,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 950
+    "registrations_count": 966
   },
   {
     "id": "e5a1d6863850bc8f39f15bcc",
@@ -243,7 +227,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 436
+    "registrations_count": 448
   },
   {
     "id": "1933710384b92fd5c39a1010",
@@ -261,7 +245,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 51
+    "registrations_count": 80
   },
   {
     "id": "b9c6e3207054f1843af91ad8",
@@ -279,7 +263,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 602
+    "registrations_count": 611
   },
   {
     "id": "23b65772faf7593c7f30aed2",
@@ -295,7 +279,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 8
+    "registrations_count": 13
   },
   {
     "id": "5444d1f87d4c0eeb16151948",
@@ -313,7 +297,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 381
+    "registrations_count": 406
   },
   {
     "id": "d2f7178ea5d4ec76f24077f9",
@@ -330,7 +314,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 334
+    "registrations_count": 342
   },
   {
     "id": "6ad1c4ddbf660ec8de31b022",
@@ -347,7 +331,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 50
+    "registrations_count": 54
   },
   {
     "id": "e21830a2f01b13d8571265a7",
@@ -382,25 +366,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 666
-  },
-  {
-    "id": "68422d1d49b7897345d68e8b",
-    "title": "FRONTIER//26",
-    "organizer": "LoveHack",
-    "url": "https://frontier26.devpost.com",
-    "start": "2026-12-04",
-    "deadline": "2026-12-11",
-    "prize": "$0",
-    "themes": [
-      "Machine Learning/AI",
-      "Beginner Friendly",
-      "Low/No Code"
-    ],
-    "format": "online",
-    "source": "Devpost",
-    "open_state": "upcoming",
-    "registrations_count": 160
+    "registrations_count": 692
   },
   {
     "id": "8d20848538d044313f93a060",
@@ -418,7 +384,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1179
+    "registrations_count": 1258
   },
   {
     "id": "078a8d38c59d019a26bf6e06",
@@ -436,7 +402,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 171
+    "registrations_count": 185
   },
   {
     "id": "dd485fc7c5d3fd8ef7ba5fef",
@@ -472,7 +438,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 275
+    "registrations_count": 287
   },
   {
     "id": "b856da1f081e23e84e7a29f2",
@@ -490,7 +456,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 3290
+    "registrations_count": 3487
   },
   {
     "id": "d6c4d8d75d5b64896c10d512",
@@ -508,7 +474,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 355
+    "registrations_count": 390
   },
   {
     "id": "091f68a6855881c616eda2c4",
@@ -526,7 +492,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 5
+    "registrations_count": 6
   },
   {
     "id": "1165dd39e94bda56f00103a3",
@@ -544,7 +510,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 683
+    "registrations_count": 703
   },
   {
     "id": "489b2cfde2d19f42126e8e9f",
@@ -562,7 +528,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 53
+    "registrations_count": 61
   },
   {
     "id": "1a5b912804ada1856b59f701",
@@ -580,7 +546,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 184
+    "registrations_count": 194
   },
   {
     "id": "f16cbe89f1edd11a0efb8db4",
@@ -598,7 +564,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 25
+    "registrations_count": 30
   },
   {
     "id": "920827af5a10671ca59692ea",
@@ -616,7 +582,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 74
+    "registrations_count": 80
   },
   {
     "id": "3e9ec4501fd7a1486d758aeb",
@@ -634,7 +600,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 369
+    "registrations_count": 382
   },
   {
     "id": "f09ff7c83544c70c8396d3b4",
@@ -651,7 +617,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 30
+    "registrations_count": 36
   },
   {
     "id": "104581d1446954f5ec0653ee",
@@ -669,7 +635,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 116
+    "registrations_count": 122
   },
   {
     "id": "0e9f6af44003e2a1298728aa",
@@ -687,7 +653,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 49
+    "registrations_count": 53
   },
   {
     "id": "9d9e35f4dede5fccf34445ed",
@@ -705,7 +671,24 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1737
+    "registrations_count": 1806
+  },
+  {
+    "id": "a0a39bf39fa006eff9b5f7ef",
+    "title": "hack55",
+    "organizer": "hack55",
+    "url": "https://hack55.devpost.com",
+    "start": "2026-12-18",
+    "deadline": "2026-12-21",
+    "prize": "$0",
+    "themes": [
+      "Beginner Friendly",
+      "Social Good"
+    ],
+    "format": "online",
+    "source": "Devpost",
+    "open_state": "upcoming",
+    "registrations_count": 0
   },
   {
     "id": "301fb37117d5825cf7315712",
@@ -723,7 +706,25 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 6914
+    "registrations_count": 7271
+  },
+  {
+    "id": "68422d1d49b7897345d68e8b",
+    "title": "FRONTIER//26",
+    "organizer": "LoveHack",
+    "url": "https://frontier26.devpost.com",
+    "start": "2026-12-04",
+    "deadline": "2026-12-24",
+    "prize": "$0",
+    "themes": [
+      "Machine Learning/AI",
+      "Beginner Friendly",
+      "Low/No Code"
+    ],
+    "format": "online",
+    "source": "Devpost",
+    "open_state": "upcoming",
+    "registrations_count": 177
   },
   {
     "id": "85957e241fb8026bbcfbae9f",
@@ -741,7 +742,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 108
+    "registrations_count": 118
   },
   {
     "id": "66edc59b359aa1183953d749",
@@ -759,7 +760,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1034
+    "registrations_count": 1082
   },
   {
     "id": "b20b8891c17ea0d3b42cdd39",
@@ -777,7 +778,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 996
+    "registrations_count": 1056
   },
   {
     "id": "b38619b7764ded4f7da6bfd2",
@@ -795,7 +796,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 2
+    "registrations_count": 3
   },
   {
     "id": "d3c813775972cba8c864bf17",
@@ -813,7 +814,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1
+    "registrations_count": 3
   },
   {
     "id": "2bcd3452e2dfdb351e0a799f",
@@ -831,7 +832,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 13
+    "registrations_count": 14
   },
   {
     "id": "e9e92f3f495c97a548df54b0",
@@ -849,7 +850,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 32
+    "registrations_count": 38
   },
   {
     "id": "d3fb2372c50726b72587bcca",
@@ -867,7 +868,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 16
+    "registrations_count": 25
   },
   {
     "id": "153cc158b9c0badd31e63eef",
@@ -884,7 +885,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 148
+    "registrations_count": 150
   },
   {
     "id": "b456a0d1f9bca3e1506c3d18",
@@ -902,7 +903,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 70
+    "registrations_count": 86
   },
   {
     "id": "af8af0b8b82c70cde8a12578",
@@ -920,7 +921,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 414
+    "registrations_count": 419
   },
   {
     "id": "200ecd2cd8a2dfd38ee490ec",
@@ -938,7 +939,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 15
+    "registrations_count": 16
   },
   {
     "id": "a2557a7636347a1956e64c4e",
@@ -956,7 +957,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 3
+    "registrations_count": 4
   },
   {
     "id": "c5d04e3c1adc0f703658b5b2",
@@ -974,7 +975,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 190
+    "registrations_count": 194
   },
   {
     "id": "7bf233dadd6c02c3e738e8e3",
@@ -992,7 +993,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 2968
+    "registrations_count": 3153
   },
   {
     "id": "dbe61505cd450e598c45fd31",
@@ -1010,7 +1011,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 40
+    "registrations_count": 41
   },
   {
     "id": "fb6be0ee02777f466cd40a93",
@@ -1028,7 +1029,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1878
+    "registrations_count": 2038
   },
   {
     "id": "d6bca307c5772604863fad51",
@@ -1046,7 +1047,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 484
+    "registrations_count": 492
   },
   {
     "id": "c81a6b7044d0b579a4dc4998",
@@ -1064,7 +1065,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1088
+    "registrations_count": 1103
   },
   {
     "id": "e320662f94c4b376e63bb4ab",
@@ -1085,6 +1086,24 @@
     "registrations_count": 1
   },
   {
+    "id": "3171d83af557d73268dd942e",
+    "title": "FrostByte",
+    "organizer": "Vraelis",
+    "url": "https://frost-byte.devpost.com",
+    "start": "2027-01-02",
+    "deadline": "2027-01-17",
+    "prize": "$1,000",
+    "themes": [
+      "Health",
+      "Machine Learning/AI",
+      "Social Good"
+    ],
+    "format": "online",
+    "source": "Devpost",
+    "open_state": "upcoming",
+    "registrations_count": 3
+  },
+  {
     "id": "0978690b866b2d74fc6057d2",
     "title": "Syntax Hacks 2026",
     "organizer": "Syntax Hacks Team",
@@ -1098,7 +1117,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 128
+    "registrations_count": 147
   },
   {
     "id": "e77bb013b884f3b97889dde7",
@@ -1116,7 +1135,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 1965
+    "registrations_count": 2066
   },
   {
     "id": "40dc9066b27d68392ee3e4ca",
@@ -1134,7 +1153,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 371
+    "registrations_count": 642
   },
   {
     "id": "cc044232c0b15cb5fdb67a10",
@@ -1152,7 +1171,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 39
+    "registrations_count": 42
   },
   {
     "id": "75a228e19f6465ddb7ef5540",
@@ -1170,7 +1189,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 37
+    "registrations_count": 48
   },
   {
     "id": "b077edf9c02bf492199b158e",
@@ -1188,7 +1207,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 179
+    "registrations_count": 190
   },
   {
     "id": "dc8d19f0f83559a380d3c345",
@@ -1206,7 +1225,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 593
+    "registrations_count": 651
   },
   {
     "id": "70217f38fb6b1abf84cd5d0c",
@@ -1224,7 +1243,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 36
+    "registrations_count": 40
   },
   {
     "id": "9124753b17711638cc8cc3c4",
@@ -1242,7 +1261,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 268
+    "registrations_count": 276
   },
   {
     "id": "2cd1a72cc4ce08af2a9ebe93",
@@ -1251,7 +1270,7 @@
     "url": "https://burhacks.devpost.com",
     "start": "2027-02-05",
     "deadline": "2027-02-12",
-    "prize": "$2,000",
+    "prize": "$2,090",
     "themes": [
       "AR/VR",
       "Machine Learning/AI",
@@ -1260,7 +1279,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 11
+    "registrations_count": 12
   },
   {
     "id": "229a7f70e5d2663d213abb05",
@@ -1278,7 +1297,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 85
+    "registrations_count": 89
   },
   {
     "id": "9cff894daed9fb5865810305",
@@ -1296,7 +1315,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 241
+    "registrations_count": 265
   },
   {
     "id": "4485a6e007f3bf9e1879b803",
@@ -1314,7 +1333,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 18
+    "registrations_count": 19
   },
   {
     "id": "03aed8b5408dae13fc9f5d83",
@@ -1332,7 +1351,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 19
+    "registrations_count": 20
   },
   {
     "id": "9e24fe1286bf77d792877196",
@@ -1350,7 +1369,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 1
+    "registrations_count": 2
   },
   {
     "id": "8ddf3ea32e094c1751835c7c",
@@ -1404,7 +1423,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 124
+    "registrations_count": 130
   },
   {
     "id": "914353ec8a314f7f9587b2f6",
@@ -1422,7 +1441,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 81
+    "registrations_count": 84
   },
   {
     "id": "c0c72b7f5fb97cffff4ae887",
@@ -1438,7 +1457,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 65
+    "registrations_count": 76
   },
   {
     "id": "49fe87b87385583ff2f03a1a",
@@ -1455,7 +1474,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 1
+    "registrations_count": 2
   },
   {
     "id": "209b5bca556f161667091cb7",
@@ -1473,7 +1492,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 13
+    "registrations_count": 14
   },
   {
     "id": "7df605e708b13fac1945587a",
@@ -1491,7 +1510,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 33
+    "registrations_count": 35
   },
   {
     "id": "b3c2ca9e06559c2b2d0fda69",
@@ -1509,6 +1528,6 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 105
+    "registrations_count": 108
   }
 ]
