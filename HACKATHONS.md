@@ -16,18 +16,13 @@
 
 ## 참가 가능 해커톤
 
-> Last updated: 2026-12-10 09:44 UTC
+> Last updated: 2026-12-11 10:56 UTC
 
 온라인 참여가 가능한 행사입니다. 시각이 없는 마감은 출처의 날짜를 그대로 표시합니다.
 MLH는 행사 종료 시각을 마감으로 사용합니다. 참가 자격과 정확한 제출 시각은 행사 링크에서 확인하세요.
 
 | 해커톤 | 주최 | 마감 (KST) | 상금 | 테마 | 출처 |
 |---|---|---|---|---|---|
-| [AI OpenBuild](<https://ai-openbuild.devpost.com>) | AI OpenBuild | 2026-12-10 (시각 미제공) | $150 | Beginner Friendly, Machine Learning/AI, Open Ended | Devpost |
-| [Dev Winter of Creativity](<https://devwoc.devpost.com>) | Hackspire AI | 2026-12-10 (시각 미제공) | $0 | Enterprise, Low/No Code, Productivity | Devpost |
-| [Green Shift Hacks](<https://green-shift-hacks.devpost.com>) | HackathonForEveryone | 2026-12-10 (시각 미제공) | $125 | Beginner Friendly, Social Good | Devpost |
-| [Peninsula Innovation Hackathon](<https://peninsula-innovation-hackathon.devpost.com>) | bayhacks | 2026-12-10 (시각 미제공) | $0 | Beginner Friendly, Open Ended | Devpost |
-| [Taskforge](<https://taskforge.devpost.com>) | HackathonForEveryone | 2026-12-10 (시각 미제공) | $0 | Beginner Friendly, Quantum | Devpost |
 | [AWS MSP AI Hackathon](<https://aws-agentic-msp.devpost.com>) | AWS | 2026-12-11 (시각 미제공) | $64,000 | Machine Learning/AI, Productivity, Web | Devpost |
 | [Creators AI Winter Challenge](<https://creators-ai-winter-challenge.devpost.com>) | Creators AI | 2026-12-11 (시각 미제공) | $0 | Enterprise, Fintech, Productivity | Devpost |
 | [Relate by Neo4j Hackathon](<https://relate.devpost.com>) | Neo4j | 2026-12-11 (시각 미제공) | $0 | Databases, Machine Learning/AI, Productivity | Devpost |
@@ -96,6 +91,7 @@ MLH는 행사 종료 시각을 마감으로 사용합니다. 참가 자격과 �
 | [HACKRISE'26](<https://hackrise-26.devpost.com>) | Mulearn MBCCET | 2027-01-31 (시각 미제공) | ₹ 1,000 | DevOps, Machine Learning/AI, Web | Devpost |
 | [HackOut! 2027](<https://hackout-branchout.devpost.com>) | BranchOut! | 2027-02-01 (시각 미제공) | $3,000 | Quantum, Beginner Friendly, Social Good | Devpost |
 | [Build with AI - PICO Space Program](<https://pico-space-program.devpost.com>) | XR Bootcamp | 2027-02-01 (시각 미제공) | $51,000 | AR/VR, Machine Learning/AI, Web | Devpost |
+| [Students in AI Build Challenge](<https://students-in-ai-build-challenge.devpost.com>) | Students in AI | 2027-02-01 (시각 미제공) | $0 | Beginner Friendly, Machine Learning/AI, Social Good | Devpost |
 | [SunnyHacks Jan 2027](<https://sunnyhacks-jan-2027.devpost.com>) | SunnyHacks | 2027-02-01 (시각 미제공) | $0 | Beginner Friendly, Machine Learning/AI, Productivity | Devpost |
 | [HackTitan](<https://hacktitan.devpost.com>) | IWU | 2027-02-04 (시각 미제공) | $10,000 | Beginner Friendly, Databases, DevOps | Devpost |
 | [AGENTRA 2K26](<https://agentra-2k26.devpost.com>) | Innovation Hacks | 2027-02-12 (시각 미제공) | $0 | Machine Learning/AI, Open Ended, Productivity | Devpost |
