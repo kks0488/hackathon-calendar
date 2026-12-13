@@ -16,25 +16,19 @@
 
 ## 참가 가능 해커톤
 
-> Last updated: 2026-12-12 11:12 UTC
+> Last updated: 2026-12-13 09:08 UTC
 
 온라인 참여가 가능한 행사입니다. 시각이 없는 마감은 출처의 날짜를 그대로 표시합니다.
 MLH는 행사 종료 시각을 마감으로 사용합니다. 참가 자격과 정확한 제출 시각은 행사 링크에서 확인하세요.
 
 | 해커톤 | 주최 | 마감 (KST) | 상금 | 테마 | 출처 |
 |---|---|---|---|---|---|
-| [BUILD 4 ALL](<https://build4all.devpost.com>) | CS4ALL | 2026-12-12 (시각 미제공) | $0 | Beginner Friendly, Education, Machine Learning/AI | Devpost |
-| [Westlake_Chaparrals_Hack](<https://chaparrals.devpost.com>) | Westlake High School | 2026-12-12 (시각 미제공) | $0 | Beginner Friendly, Low/No Code, Open Ended | Devpost |
-| [Creators AI Winter Challenge](<https://creators-ai-winter-challenge.devpost.com>) | Creators AI | 2026-12-12 (시각 미제공) | $0 | Enterprise, Fintech, Productivity | Devpost |
-| [Dev Winter of Creativity](<https://devwoc.devpost.com>) | Hackspire AI | 2026-12-12 (시각 미제공) | $0 | Enterprise, Low/No Code, Productivity | Devpost |
 | [AI Sprouts Winter Hackathon](<https://ai-sprouts-winter-hackathon.devpost.com>) | AI Sprouts | 2026-12-13 (시각 미제공) | $100 | Beginner Friendly, Machine Learning/AI, Web | Devpost |
-| [Global AI and Robotics Hackathon 2026](<https://aimlhacktathon2026.devpost.com>) | IEEE RAS Studendent Branch at COMSAT ATD | 2026-12-13 (시각 미제공) | $0 | Machine Learning/AI, Robotic Process Automation, Beginner Friendly | Devpost |
 | [InnovateHER Hackathon: Girls Who Code](<https://hackathon-girls-who-code.devpost.com>) | Girls Who Code | 2026-12-13 (시각 미제공) | $0 | Beginner Friendly, Open Ended, Social Good | Devpost |
 | [QNX Global Hackathon](<https://qnx.devpost.com>) | QNX | 2026-12-15 (시각 미제공) | $50,000 | IoT, Machine Learning/AI, Open Ended | Devpost |
 | [Silicon Valley Buildathon](<https://silicon-valley-buildathon.devpost.com>) | Silicon Hacks Team | 2026-12-15 (시각 미제공) | $500 | Open Ended, Beginner Friendly, Low/No Code | Devpost |
 | [Meltdown Hacks](<https://meltdown-hacks.devpost.com>) | Markham Hackers | 2026-12-16 (시각 미제공) | $CAD 0 | Beginner Friendly, Gaming, Open Ended | Devpost |
 | [ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)](<https://ml-build-challenge-4.devpost.com>) | ML Empowerment Foundation | 2026-12-16 (시각 미제공) | $0 | Beginner Friendly, Machine Learning/AI, Social Good | Devpost |
-| [UGREEN Hackathon 2026 on AI NAS](<https://ugreenhackathon.devpost.com>) | UGREEN | 2026-12-16 (시각 미제공) | $46,000 | Lifehacks, Machine Learning/AI, Productivity | Devpost |
 | [Arioron Think 2026](<https://arioron-think-2026.devpost.com>) | Arioron | 2026-12-17 (시각 미제공) | $0 | Beginner Friendly, Education, Social Good | Devpost |
 | [AI Agents for Founders Challenge — HETIC 2026](<https://ai-agents-founders-hetic-26.devpost.com>) | HETIC | 2026-12-18 (시각 미제공) | €1,000 | Low/No Code, Machine Learning/AI, Productivity | Devpost |
 | [Hack4Service: AcessHack](<https://hack4service-neurohack.devpost.com>) | Hack4Service | 2026-12-18 (시각 미제공) | $35 | Design, Education, Health | Devpost |
