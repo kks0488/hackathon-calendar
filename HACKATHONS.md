@@ -16,19 +16,21 @@
 
 ## 참가 가능 해커톤
 
-> Last updated: 2026-12-19 00:37 UTC
+> Last updated: 2026-12-19 23:54 UTC
 
 온라인 참여가 가능한 행사입니다. 시각이 없는 마감은 출처의 날짜를 그대로 표시합니다.
 MLH는 행사 종료 시각을 마감으로 사용합니다. 참가 자격과 정확한 제출 시각은 행사 링크에서 확인하세요.
 
 | 해커톤 | 주최 | 마감 (KST) | 상금 | 테마 | 출처 |
 |---|---|---|---|---|---|
-| [Ryze Hacks 2026](<https://ryzehacks.devpost.com>) | ryze | 2026-12-19 (시각 미제공) | $0 | Education, Beginner Friendly, Productivity | Devpost |
-| [STEM For Tomorrow](<https://stem-for-tomorrow.devpost.com>) | GlobalInnovationLeague | 2026-12-19 (시각 미제공) | $100 | AR/VR, Beginner Friendly, Social Good | Devpost |
 | [AccessED Hacks](<https://accessed-hacks.devpost.com>) | AccessEDnpo | 2026-12-20 (시각 미제공) | $225 | Beginner Friendly, Education, Social Good | Devpost |
+| [Creators AI Winter Challenge](<https://creators-ai-winter-challenge.devpost.com>) | Creators AI | 2026-12-20 (시각 미제공) | $0 | Enterprise, Fintech, Productivity | Devpost |
+| [Dev Winter of Creativity](<https://devwoc.devpost.com>) | Hackspire AI | 2026-12-20 (시각 미제공) | $0 | Enterprise, Low/No Code, Productivity | Devpost |
 | [Hackstead: Winterfest](<https://hackstead.devpost.com>) | Hackstead | 2026-12-20 (시각 미제공) | $2,930 | Beginner Friendly, Machine Learning/AI | Devpost |
 | [OVO Hack 48](<https://ovo-hack-48.devpost.com>) | Ovo Talent | 2026-12-20 (시각 미제공) | $0 | Beginner Friendly, Machine Learning/AI, Productivity | Devpost |
 | [Global Perceive Drawing Challenge](<https://perceive-drawing-challenge.devpost.com>) | Perceive | 2026-12-20 (시각 미제공) | $50 | Beginner Friendly, Design, Music/Art | Devpost |
+| [STEM For Tomorrow](<https://stem-for-tomorrow.devpost.com>) | GlobalInnovationLeague | 2026-12-20 (시각 미제공) | $100 | AR/VR, Beginner Friendly, Social Good | Devpost |
+| [STEM2Connect AI Hackathon](<https://stem2connect-online-hackathon.devpost.com>) | STEM2Connect | 2026-12-20 (시각 미제공) | $0 | Beginner Friendly, Education, Web | Devpost |
 | [Arbiter Hacks V1](<https://arbiter-hacks-v1.devpost.com>) | Arbiter | 2026-12-21 (시각 미제공) | $7,800 | Beginner Friendly, Machine Learning/AI, Open Ended | Devpost |
 | [Codegeist 2026: Build with context. Ship with confidence.](<https://codegeist2026.devpost.com>) | Atlassian | 2026-12-22 (시각 미제공) | $120,000 | Machine Learning/AI, Enterprise, Productivity | Devpost |
 | [Larpathon](<https://larpathon1.devpost.com>) | Ronak Sarda | 2026-12-22 (시각 미제공) | $500 | Machine Learning/AI, Open Ended, Beginner Friendly | Devpost |
@@ -44,7 +46,8 @@ MLH는 행사 종료 시각을 마감으로 사용합니다. 참가 자격과 �
 | [Smart Infrastructure](<https://smart-infrastructure.devpost.com>) | GlobalInnovationLeague | 2026-12-26 (시각 미제공) | $0 | Beginner Friendly, Education, Low/No Code | Devpost |
 | [AI for Humanity](<https://ai-for-humanity.devpost.com>) | GlobalInnovationLeague | 2026-12-27 (시각 미제공) | $0 | AR/VR, Beginner Friendly, Design | Devpost |
 | [checkpoint x lineage — unfinished business](<https://checkpoint-x-lineage.devpost.com>) | Checkpoint | 2026-12-27 (시각 미제공) | $25,563 | Beginner Friendly, Machine Learning/AI, Open Ended | Devpost |
-| [ForgeHacks December 2026](<https://forgehacks-december-2026.devpost.com>) | ForgeHacks | 2026-12-27 (시각 미제공) | $29,961 | Beginner Friendly, Machine Learning/AI, Social Good | Devpost |
+| [ForgeHacks December 2026](<https://forgehacks-december-2026.devpost.com>) | ForgeHacks | 2026-12-27 (시각 미제공) | $30,901 | Beginner Friendly, Machine Learning/AI, Social Good | Devpost |
+| [Global Mathematical Modeling &amp; Innovation Challenge](<https://gil-math-modeling.devpost.com>) | GlobalInnovationLeague | 2026-12-27 (시각 미제공) | $0 | Beginner Friendly, Education, Low/No Code | Devpost |
 | [Global FinTech Innovation Challenge 2026](<https://global-fintech-2026.devpost.com>) | GlobalInnovationLeague | 2026-12-27 (시각 미제공) | $0 | Beginner Friendly, Fintech, Machine Learning/AI | Devpost |
 | [NeuroAI Hackathon](<https://neuroai-hackathon.devpost.com>) | NeuroAI Initiative | 2026-12-27 (시각 미제공) | $50 | Machine Learning/AI, Mobile, Web | Devpost |
 | [UrbanForge: Engineering Tomorrow's Cities](<https://urbanforge.devpost.com>) | GlobalInnovationLeague | 2026-12-28 (시각 미제공) | $0 | AR/VR, Design, Education | Devpost |
@@ -60,7 +63,7 @@ MLH는 행사 종료 시각을 마감으로 사용합니다. 참가 자격과 �
 | [CodeTheCure Winter Hackathon: Advancing the Future of Oncology](<https://codethecure-winter-hackathon.devpost.com>) | CodeTheCure | 2027-01-06 (시각 미제공) | $0 | Education, Health, Beginner Friendly | Devpost |
 | [MOROCCO DEV CHALLENGE 2027](<https://morocco-dev-challenge-2027.devpost.com>) | Independent Student Organizer | 2027-01-08 (시각 미제공) | $0 | Beginner Friendly, Web, Design | Devpost |
 | [AI in Finance: Investing &amp; Financial Decisions](<https://ai-in-finance-investing.devpost.com>) | Open Health AI Collective | 2027-01-10 (시각 미제공) | $0 | Beginner Friendly, Fintech, Machine Learning/AI | Devpost |
-| [checkpoint 1 — games for good](<https://checkpoint-1.devpost.com>) | Checkpoint | 2027-01-10 (시각 미제공) | $16,393 | Gaming, Machine Learning/AI, Social Good | Devpost |
+| [checkpoint 1 — games for good](<https://checkpoint-1.devpost.com>) | Checkpoint | 2027-01-10 (시각 미제공) | $18,221 | Gaming, Machine Learning/AI, Social Good | Devpost |
 | [LyfeHacks 2027](<https://lyfehacks.devpost.com>) | Nerds Room Singapore | 2027-01-10 (시각 미제공) | $0 | Beginner Friendly, Design, Lifehacks | Devpost |
 | [Open Agentic Web Challenge](<https://cognizant-agenticweb.devpost.com>) | Cognizant | 2027-01-11 (시각 미제공) | $10,000 | Machine Learning/AI, Web, Social Good | Devpost |
 | [CSAIC Hack-AI-Thon](<https://csaic-hackaithon.devpost.com>) | Computer Science and AI Circle @ IISH | 2027-01-11 (시각 미제공) | ₹ 0 | Education, Machine Learning/AI, Social Good | Devpost |
