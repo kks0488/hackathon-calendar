@@ -1,29 +1,11 @@
 [
   {
-    "id": "301fb37117d5825cf7315712",
-    "title": "Codegeist 2026: Build with context. Ship with confidence.",
-    "organizer": "Atlassian",
-    "url": "https://codegeist2026.devpost.com",
-    "start": "2026-10-27",
-    "deadline": "2026-12-22",
-    "prize": "$120,000",
-    "themes": [
-      "Machine Learning/AI",
-      "Enterprise",
-      "Productivity"
-    ],
-    "format": "online",
-    "source": "Devpost",
-    "open_state": "open",
-    "registrations_count": 12533
-  },
-  {
     "id": "38d4457b35b61507367959f5",
     "title": "Creators AI Winter Challenge",
     "organizer": "Creators AI",
     "url": "https://creators-ai-winter-challenge.devpost.com",
     "start": "2026-11-19",
-    "deadline": "2026-12-22",
+    "deadline": "2026-12-23",
     "prize": "$0",
     "themes": [
       "Enterprise",
@@ -33,7 +15,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 384
+    "registrations_count": 394
   },
   {
     "id": "193abe8a96a92f96cbbaabf9",
@@ -41,7 +23,7 @@
     "organizer": "Hackspire AI",
     "url": "https://devwoc.devpost.com",
     "start": "2026-12-02",
-    "deadline": "2026-12-22",
+    "deadline": "2026-12-23",
     "prize": "$0",
     "themes": [
       "Enterprise",
@@ -51,25 +33,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 217
-  },
-  {
-    "id": "bc917f158c8af94d86f28f1c",
-    "title": "Larpathon",
-    "organizer": "Ronak Sarda",
-    "url": "https://larpathon1.devpost.com",
-    "start": "2026-12-22",
-    "deadline": "2026-12-22",
-    "prize": "$500",
-    "themes": [
-      "Machine Learning/AI",
-      "Open Ended",
-      "Beginner Friendly"
-    ],
-    "format": "online",
-    "source": "Devpost",
-    "open_state": "upcoming",
-    "registrations_count": 839
+    "registrations_count": 227
   },
   {
     "id": "68422d1d49b7897345d68e8b",
@@ -87,7 +51,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 460
+    "registrations_count": 482
   },
   {
     "id": "85957e241fb8026bbcfbae9f",
@@ -105,7 +69,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 249
+    "registrations_count": 260
   },
   {
     "id": "66edc59b359aa1183953d749",
@@ -123,7 +87,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1691
+    "registrations_count": 1747
   },
   {
     "id": "ff56d43487cfe633c6afdd46",
@@ -135,13 +99,13 @@
     "prize": "$0",
     "themes": [
       "Beginner Friendly",
-      "COVID-19",
-      "Education"
+      "Education",
+      "Health"
     ],
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 163
+    "registrations_count": 168
   },
   {
     "id": "22dc7d4054d1bc3b275df732",
@@ -159,7 +123,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 24
+    "registrations_count": 35
   },
   {
     "id": "ff286cb33798eb111c0db7c8",
@@ -172,12 +136,12 @@
     "themes": [
       "Beginner Friendly",
       "Education",
-      "Low/No Code"
+      "Machine Learning/AI"
     ],
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 102
+    "registrations_count": 112
   },
   {
     "id": "32bc8036fce2db32ae47a114",
@@ -190,12 +154,12 @@
     "themes": [
       "Beginner Friendly",
       "Design",
-      "DevOps"
+      "Education"
     ],
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 89
+    "registrations_count": 93
   },
   {
     "id": "b20b8891c17ea0d3b42cdd39",
@@ -213,7 +177,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1851
+    "registrations_count": 1902
   },
   {
     "id": "3740796eb01619499c3785b7",
@@ -224,14 +188,14 @@
     "deadline": "2026-12-26",
     "prize": "$0",
     "themes": [
-      "AR/VR",
       "Beginner Friendly",
-      "Education"
+      "Education",
+      "Health"
     ],
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 185
+    "registrations_count": 190
   },
   {
     "id": "068363aa6eaa3d1a8303256b",
@@ -242,13 +206,14 @@
     "deadline": "2026-12-26",
     "prize": "$0",
     "themes": [
-      "Databases",
-      "Design"
+      "Beginner Friendly",
+      "Health",
+      "Machine Learning/AI"
     ],
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 191
+    "registrations_count": 199
   },
   {
     "id": "0e9f6af44003e2a1298728aa",
@@ -266,7 +231,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 165
+    "registrations_count": 176
   },
   {
     "id": "36da1cae33699c31f4a53c9f",
@@ -278,13 +243,13 @@
     "prize": "$0",
     "themes": [
       "Beginner Friendly",
-      "Education",
-      "Low/No Code"
+      "IoT",
+      "Social Good"
     ],
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 86
+    "registrations_count": 92
   },
   {
     "id": "b38619b7764ded4f7da6bfd2",
@@ -295,14 +260,14 @@
     "deadline": "2026-12-27",
     "prize": "$0",
     "themes": [
-      "AR/VR",
       "Beginner Friendly",
-      "Design"
+      "Machine Learning/AI",
+      "Social Good"
     ],
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 260
+    "registrations_count": 274
   },
   {
     "id": "ff2b3696e5acbc37081bc28e",
@@ -320,7 +285,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 79
+    "registrations_count": 107
   },
   {
     "id": "3bfe1fadc9fdb2068e03274a",
@@ -338,7 +303,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1837
+    "registrations_count": 2003
   },
   {
     "id": "849825d238998c71effa5df3",
@@ -356,7 +321,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 19
+    "registrations_count": 29
   },
   {
     "id": "1c673cefc6a891581a2c03bf",
@@ -374,7 +339,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 194
+    "registrations_count": 216
   },
   {
     "id": "8e03c17896c25272fe41b23e",
@@ -392,7 +357,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 94
+    "registrations_count": 107
   },
   {
     "id": "d3c813775972cba8c864bf17",
@@ -403,14 +368,14 @@
     "deadline": "2026-12-28",
     "prize": "$0",
     "themes": [
-      "AR/VR",
-      "Design",
-      "Education"
+      "Beginner Friendly",
+      "Machine Learning/AI",
+      "Social Good"
     ],
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 201
+    "registrations_count": 207
   },
   {
     "id": "f74a5b9aa256b89f4dee1650",
@@ -428,7 +393,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 544
+    "registrations_count": 578
   },
   {
     "id": "2bcd3452e2dfdb351e0a799f",
@@ -446,7 +411,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 88
+    "registrations_count": 99
   },
   {
     "id": "e9e92f3f495c97a548df54b0",
@@ -464,7 +429,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 120
+    "registrations_count": 124
   },
   {
     "id": "2d489e68f6088ec2b2e297f7",
@@ -480,7 +445,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 71
+    "registrations_count": 78
   },
   {
     "id": "d3fb2372c50726b72587bcca",
@@ -498,7 +463,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 121
+    "registrations_count": 128
   },
   {
     "id": "153cc158b9c0badd31e63eef",
@@ -533,7 +498,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 681
+    "registrations_count": 721
   },
   {
     "id": "d8a189fdd65667bca286560a",
@@ -551,7 +516,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1232
+    "registrations_count": 1292
   },
   {
     "id": "7e7adbf9c70dac32fec39054",
@@ -569,7 +534,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 75
+    "registrations_count": 79
   },
   {
     "id": "af8af0b8b82c70cde8a12578",
@@ -587,7 +552,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 529
+    "registrations_count": 543
   },
   {
     "id": "e64acee44df2751717dee05a",
@@ -605,7 +570,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 19
+    "registrations_count": 27
   },
   {
     "id": "200ecd2cd8a2dfd38ee490ec",
@@ -623,7 +588,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 151
+    "registrations_count": 160
   },
   {
     "id": "a2557a7636347a1956e64c4e",
@@ -641,7 +606,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 12
+    "registrations_count": 13
   },
   {
     "id": "3b672d7a952459b006c20fff",
@@ -659,7 +624,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 102
+    "registrations_count": 115
   },
   {
     "id": "c5d04e3c1adc0f703658b5b2",
@@ -677,7 +642,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 365
+    "registrations_count": 382
   },
   {
     "id": "c4c248f18c0d1c353540815a",
@@ -713,7 +678,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 7810
+    "registrations_count": 8157
   },
   {
     "id": "dbe61505cd450e598c45fd31",
@@ -731,7 +696,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 77
+    "registrations_count": 80
   },
   {
     "id": "fb6be0ee02777f466cd40a93",
@@ -749,7 +714,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 4847
+    "registrations_count": 5144
   },
   {
     "id": "853d33b08300212e67e08319",
@@ -765,7 +730,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 15
+    "registrations_count": 48
   },
   {
     "id": "6c2a932440a42807ba95f6bd",
@@ -783,7 +748,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 52
+    "registrations_count": 72
   },
   {
     "id": "d6bca307c5772604863fad51",
@@ -801,7 +766,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 567
+    "registrations_count": 568
   },
   {
     "id": "c81a6b7044d0b579a4dc4998",
@@ -819,7 +784,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1279
+    "registrations_count": 1288
   },
   {
     "id": "e320662f94c4b376e63bb4ab",
@@ -837,7 +802,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 11
+    "registrations_count": 12
   },
   {
     "id": "3171d83af557d73268dd942e",
@@ -855,7 +820,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 116
+    "registrations_count": 122
   },
   {
     "id": "0978690b866b2d74fc6057d2",
@@ -871,7 +836,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 841
+    "registrations_count": 881
   },
   {
     "id": "e77bb013b884f3b97889dde7",
@@ -889,7 +854,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 3858
+    "registrations_count": 4000
   },
   {
     "id": "f16cbe89f1edd11a0efb8db4",
@@ -907,7 +872,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 183
+    "registrations_count": 185
   },
   {
     "id": "86e2ffb7ccaee0e7d39d9f5c",
@@ -924,8 +889,8 @@
     ],
     "format": "online",
     "source": "Devpost",
-    "open_state": "upcoming",
-    "registrations_count": 14
+    "open_state": "open",
+    "registrations_count": 102
   },
   {
     "id": "40dc9066b27d68392ee3e4ca",
@@ -943,7 +908,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 6447
+    "registrations_count": 7060
   },
   {
     "id": "cc044232c0b15cb5fdb67a10",
@@ -961,7 +926,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 100
+    "registrations_count": 103
   },
   {
     "id": "bedf7ca460e74c2eb6e18d27",
@@ -997,7 +962,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 142
+    "registrations_count": 150
   },
   {
     "id": "a0a39bf39fa006eff9b5f7ef",
@@ -1032,7 +997,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 409
+    "registrations_count": 428
   },
   {
     "id": "2f8dc11c8c9aedfa43715918",
@@ -1050,7 +1015,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 0
+    "registrations_count": 1
   },
   {
     "id": "dc8d19f0f83559a380d3c345",
@@ -1059,7 +1024,7 @@
     "url": "https://pico-space-program.devpost.com",
     "start": "2026-11-18",
     "deadline": "2027-02-01",
-    "prize": "$65,000",
+    "prize": "$66,000",
     "themes": [
       "AR/VR",
       "Machine Learning/AI",
@@ -1068,7 +1033,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1607
+    "registrations_count": 1801
   },
   {
     "id": "73184ac972f485c27a98966f",
@@ -1086,7 +1051,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 42
+    "registrations_count": 47
   },
   {
     "id": "70217f38fb6b1abf84cd5d0c",
@@ -1104,7 +1069,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 305
+    "registrations_count": 332
   },
   {
     "id": "9124753b17711638cc8cc3c4",
@@ -1122,7 +1087,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 339
+    "registrations_count": 343
   },
   {
     "id": "26b6e62aa4fcc75aece44201",
@@ -1140,7 +1105,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 79
+    "registrations_count": 86
   },
   {
     "id": "2cd1a72cc4ce08af2a9ebe93",
@@ -1158,7 +1123,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 93
+    "registrations_count": 97
   },
   {
     "id": "2e4ea50cea7dfdc67b36170e",
@@ -1176,7 +1141,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 156
+    "registrations_count": 162
   },
   {
     "id": "9cff894daed9fb5865810305",
@@ -1194,7 +1159,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 538
+    "registrations_count": 558
   },
   {
     "id": "4485a6e007f3bf9e1879b803",
@@ -1230,7 +1195,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 64
+    "registrations_count": 65
   },
   {
     "id": "8ddf3ea32e094c1751835c7c",
@@ -1248,7 +1213,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 34
+    "registrations_count": 37
   },
   {
     "id": "2d7f6f88850c2425c91717bb",
@@ -1284,7 +1249,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 772
+    "registrations_count": 968
   },
   {
     "id": "60815a2431dc3052aaeccbc3",
@@ -1302,7 +1267,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 199
+    "registrations_count": 206
   },
   {
     "id": "914353ec8a314f7f9587b2f6",
@@ -1320,7 +1285,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 171
+    "registrations_count": 175
   },
   {
     "id": "c0c72b7f5fb97cffff4ae887",
@@ -1336,7 +1301,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 283
+    "registrations_count": 308
   },
   {
     "id": "49fe87b87385583ff2f03a1a",
@@ -1354,6 +1319,24 @@
     "source": "Devpost",
     "open_state": "upcoming",
     "registrations_count": 4
+  },
+  {
+    "id": "162f771a0ecede504d1539fd",
+    "title": "SourceHacks V2",
+    "organizer": "SourceHacks",
+    "url": "https://sourcehacksv2.devpost.com",
+    "start": "2027-04-09",
+    "deadline": "2027-04-10",
+    "prize": "$100",
+    "themes": [
+      "Beginner Friendly",
+      "Education",
+      "Social Good"
+    ],
+    "format": "online",
+    "source": "Devpost",
+    "open_state": "upcoming",
+    "registrations_count": 2
   },
   {
     "id": "209b5bca556f161667091cb7",
@@ -1407,7 +1390,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 67
+    "registrations_count": 68
   },
   {
     "id": "241bfb5672d86ece4d04dac4",
@@ -1443,7 +1426,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 5
+    "registrations_count": 7
   },
   {
     "id": "b3c2ca9e06559c2b2d0fda69",
