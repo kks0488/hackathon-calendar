@@ -16,32 +16,24 @@
 
 ## 참가 가능 해커톤
 
-> Last updated: 2026-12-26 01:15 UTC
+> Last updated: 2026-12-27 00:53 UTC
 
 온라인 참여가 가능한 행사입니다. 시각이 없는 마감은 출처의 날짜를 그대로 표시합니다.
 MLH는 행사 종료 시각을 마감으로 사용합니다. 참가 자격과 정확한 제출 시각은 행사 링크에서 확인하세요.
 
 | 해커톤 | 주최 | 마감 (KST) | 상금 | 테마 | 출처 |
 |---|---|---|---|---|---|
-| [BioDiscovery: Exploring the Science of Life](<https://biodiscovery.devpost.com>) | GlobalInnovationLeague | 2026-12-26 (시각 미제공) | $0 | Beginner Friendly, Education, Health | Devpost |
-| [CiV Advent Mini-CTF Week](<https://civ-advent-mini-ctf-week.devpost.com>) | CiV | 2026-12-26 (시각 미제공) | $10 | Beginner Friendly, Cybersecurity, Low/No Code | Devpost |
-| [Computational Science Challenge](<https://computational-science.devpost.com>) | GlobalInnovationLeague | 2026-12-26 (시각 미제공) | $0 | Beginner Friendly, Education, Machine Learning/AI | Devpost |
-| [Dev Winter of Creativity](<https://devwoc.devpost.com>) | Hackspire AI | 2026-12-26 (시각 미제공) | $0 | Enterprise, Low/No Code, Productivity | Devpost |
-| [Future Materials](<https://future-materials.devpost.com>) | GlobalInnovationLeague | 2026-12-26 (시각 미제공) | $0 | Beginner Friendly, Design, Education | Devpost |
-| [GenHacks](<https://genhacks-open.devpost.com>) | Shail &amp; Sharaf | 2026-12-26 (시각 미제공) | $CAD 1,050 | Beginner Friendly, IoT, Machine Learning/AI | Devpost |
-| [GenomeX: Decoding the Blueprint of Life](<https://genomex.devpost.com>) | GlobalInnovationLeague | 2026-12-26 (시각 미제공) | $0 | Beginner Friendly, Education, Health | Devpost |
-| [NeuroQuest - Exploring the Science of the Mind](<https://neuro-quest.devpost.com>) | GlobalInnovationLeague | 2026-12-26 (시각 미제공) | $0 | Beginner Friendly, Health, Machine Learning/AI | Devpost |
-| [Global Perceive Drawing Challenge](<https://perceive-drawing-challenge.devpost.com>) | Perceive | 2026-12-26 (시각 미제공) | $50 | Beginner Friendly, Design, Music/Art | Devpost |
-| [Smart Infrastructure](<https://smart-infrastructure.devpost.com>) | GlobalInnovationLeague | 2026-12-26 (시각 미제공) | $0 | Beginner Friendly, IoT, Social Good | Devpost |
 | [AI for Humanity](<https://ai-for-humanity.devpost.com>) | GlobalInnovationLeague | 2026-12-27 (시각 미제공) | $0 | Beginner Friendly, Machine Learning/AI, Social Good | Devpost |
 | [checkpoint x lineage — unfinished business](<https://checkpoint-x-lineage.devpost.com>) | Checkpoint | 2026-12-27 (시각 미제공) | $25,563 | Beginner Friendly, Machine Learning/AI, Open Ended | Devpost |
 | [ForgeHacks December 2026](<https://forgehacks-december-2026.devpost.com>) | ForgeHacks | 2026-12-27 (시각 미제공) | $33,001 | Beginner Friendly, Machine Learning/AI, Social Good | Devpost |
 | [Global Mathematical Modeling &amp; Innovation Challenge](<https://gil-math-modeling.devpost.com>) | GlobalInnovationLeague | 2026-12-27 (시각 미제공) | $0 | Beginner Friendly, Education, Low/No Code | Devpost |
 | [Global FinTech Innovation Challenge 2026](<https://global-fintech-2026.devpost.com>) | GlobalInnovationLeague | 2026-12-27 (시각 미제공) | $0 | Beginner Friendly, Fintech, Machine Learning/AI | Devpost |
 | [NeuroAI Hackathon](<https://neuroai-hackathon.devpost.com>) | NeuroAI Initiative | 2026-12-27 (시각 미제공) | $50 | Machine Learning/AI, Mobile, Web | Devpost |
+| [Silicon Valley Buildathon](<https://silicon-valley-buildathon.devpost.com>) | Silicon Hacks Team | 2026-12-28 (시각 미제공) | $500 | Open Ended, Beginner Friendly, Low/No Code | Devpost |
 | [UrbanForge: Engineering Tomorrow's Cities](<https://urbanforge.devpost.com>) | GlobalInnovationLeague | 2026-12-28 (시각 미제공) | $0 | Beginner Friendly, Machine Learning/AI, Social Good | Devpost |
 | [ConstructEd 2026](<https://constructed-2026.devpost.com>) | LeapOn | 2026-12-29 (시각 미제공) | $500 | Education, Machine Learning/AI, Open Ended | Devpost |
 | [CrackleHacks](<https://cracklehacks.devpost.com>) | Hyperlattice | 2026-12-30 (시각 미제공) | $335 | Education, Gaming, Web | Devpost |
+| [NeuroQuest - Exploring the Science of the Mind](<https://neuro-quest.devpost.com>) | GlobalInnovationLeague | 2026-12-30 (시각 미제공) | $0 | Beginner Friendly, Health, Machine Learning/AI | Devpost |
 | [305 CodeFest Edition December 2026 — 305Hackathons.vercel.app](<https://305codefestdec2026.devpost.com>) | COLORSTACKatFIU | 2026-12-31 (시각 미제공) | $0 | Beginner Friendly, Cybersecurity, Education | Devpost |
 | [CSAI RESEARCH &#124; WINTER 26](<https://csai-research-winter-26.devpost.com>) | Cal Poly San Luis Obispo | 2026-12-31 (시각 미제공) | $1,000 | Machine Learning/AI | Devpost |
 | [Global Open source competition (Elite Coders Winter of Code)](<https://ecwoc.devpost.com>) | elite coders | 2026-12-31 (시각 미제공) | $0 | Beginner Friendly, Low/No Code, Open Ended | Devpost |
