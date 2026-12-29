@@ -16,17 +16,15 @@
 
 ## 참가 가능 해커톤
 
-> Last updated: 2026-12-28 01:16 UTC
+> Last updated: 2026-12-29 03:44 UTC
 
 온라인 참여가 가능한 행사입니다. 시각이 없는 마감은 출처의 날짜를 그대로 표시합니다.
 MLH는 행사 종료 시각을 마감으로 사용합니다. 참가 자격과 정확한 제출 시각은 행사 링크에서 확인하세요.
 
 | 해커톤 | 주최 | 마감 (KST) | 상금 | 테마 | 출처 |
 |---|---|---|---|---|---|
-| [Dev Winter of Creativity](<https://devwoc.devpost.com>) | Hackspire AI | 2026-12-28 (시각 미제공) | $0 | Enterprise, Low/No Code, Productivity | Devpost |
-| [Silicon Valley Buildathon](<https://silicon-valley-buildathon.devpost.com>) | Silicon Hacks Team | 2026-12-28 (시각 미제공) | $500 | Open Ended, Beginner Friendly, Low/No Code | Devpost |
-| [UrbanForge: Engineering Tomorrow's Cities](<https://urbanforge.devpost.com>) | GlobalInnovationLeague | 2026-12-28 (시각 미제공) | $0 | Beginner Friendly, Machine Learning/AI, Social Good | Devpost |
 | [ConstructEd 2026](<https://constructed-2026.devpost.com>) | LeapOn | 2026-12-29 (시각 미제공) | $500 | Education, Machine Learning/AI, Open Ended | Devpost |
+| [Dev Winter of Creativity](<https://devwoc.devpost.com>) | Hackspire AI | 2026-12-29 (시각 미제공) | $0 | Enterprise, Low/No Code, Productivity | Devpost |
 | [CrackleHacks](<https://cracklehacks.devpost.com>) | Hyperlattice | 2026-12-30 (시각 미제공) | $335 | Education, Gaming, Web | Devpost |
 | [NeuroQuest - Exploring the Science of the Mind](<https://neuro-quest.devpost.com>) | GlobalInnovationLeague | 2026-12-30 (시각 미제공) | $0 | Beginner Friendly, Health, Machine Learning/AI | Devpost |
 | [305 CodeFest Edition December 2026 — 305Hackathons.vercel.app](<https://305codefestdec2026.devpost.com>) | COLORSTACKatFIU | 2026-12-31 (시각 미제공) | $0 | Beginner Friendly, Cybersecurity, Education | Devpost |
@@ -78,6 +76,7 @@ MLH는 행사 종료 시각을 마감으로 사용합니다. 참가 자격과 �
 | [Teens in AI Global Challenge 2027](<https://teens-in-ai.devpost.com>) | Teens in AI | 2027-02-15 (시각 미제공) | $0 | Databases, Web, Beginner Friendly | Devpost |
 | [MEGA Hackathon 2027](<https://megahackathon-27.devpost.com>) | MegaHackathonLeague | 2027-02-21 (시각 미제공) | $0 | COVID-19, Health, Beginner Friendly | Devpost |
 | [Launchly Project Sprint](<https://launchlyapp.devpost.com>) | Launchly | 2027-02-24 (시각 미제공) | $1,500 | Beginner Friendly, Open Ended, Social Good | Devpost |
+| [Devsprint](<https://devsprint.devpost.com>) | devharbour | 2027-02-27 (시각 미제공) | ₹ 0 | Beginner Friendly, Open Ended, Web | Devpost |
 | [JanHacks™ 2027](<https://janhacks-2027.devpost.com>) | JanHacks | 2027-03-01 (시각 미제공) | $0 | Beginner Friendly, Design, Open Ended | Devpost |
 | [WiCS Hackathon](<https://wics-hackathon.devpost.com>) | MLH | 2027-03-02 (시각 미제공) | $0 | Beginner Friendly, Design, Education | Devpost |
 | [Nebius AI Builder Hackathon](<https://nebiusaibuilderhackathon.devpost.com>) | nebius | 2027-03-11 (시각 미제공) | $50,000 | Machine Learning/AI, Beginner Friendly, Robotic Process Automation | Devpost |

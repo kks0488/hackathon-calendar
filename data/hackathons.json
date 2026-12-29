@@ -1,59 +1,5 @@
 [
   {
-    "id": "193abe8a96a92f96cbbaabf9",
-    "title": "Dev Winter of Creativity",
-    "organizer": "Hackspire AI",
-    "url": "https://devwoc.devpost.com",
-    "start": "2026-12-02",
-    "deadline": "2026-12-28",
-    "prize": "$0",
-    "themes": [
-      "Enterprise",
-      "Low/No Code",
-      "Productivity"
-    ],
-    "format": "online",
-    "source": "Devpost",
-    "open_state": "open",
-    "registrations_count": 304
-  },
-  {
-    "id": "d6c4d8d75d5b64896c10d512",
-    "title": "Silicon Valley Buildathon",
-    "organizer": "Silicon Hacks Team",
-    "url": "https://silicon-valley-buildathon.devpost.com",
-    "start": "2026-11-08",
-    "deadline": "2026-12-28",
-    "prize": "$500",
-    "themes": [
-      "Open Ended",
-      "Beginner Friendly",
-      "Low/No Code"
-    ],
-    "format": "online",
-    "source": "Devpost",
-    "open_state": "open",
-    "registrations_count": 820
-  },
-  {
-    "id": "d3c813775972cba8c864bf17",
-    "title": "UrbanForge: Engineering Tomorrow's Cities",
-    "organizer": "GlobalInnovationLeague",
-    "url": "https://urbanforge.devpost.com",
-    "start": "2026-12-01",
-    "deadline": "2026-12-28",
-    "prize": "$0",
-    "themes": [
-      "Beginner Friendly",
-      "Machine Learning/AI",
-      "Social Good"
-    ],
-    "format": "online",
-    "source": "Devpost",
-    "open_state": "open",
-    "registrations_count": 267
-  },
-  {
     "id": "f74a5b9aa256b89f4dee1650",
     "title": "ConstructEd 2026",
     "organizer": "LeapOn",
@@ -69,7 +15,25 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 905
+    "registrations_count": 1027
+  },
+  {
+    "id": "193abe8a96a92f96cbbaabf9",
+    "title": "Dev Winter of Creativity",
+    "organizer": "Hackspire AI",
+    "url": "https://devwoc.devpost.com",
+    "start": "2026-12-02",
+    "deadline": "2026-12-29",
+    "prize": "$0",
+    "themes": [
+      "Enterprise",
+      "Low/No Code",
+      "Productivity"
+    ],
+    "format": "online",
+    "source": "Devpost",
+    "open_state": "open",
+    "registrations_count": 324
   },
   {
     "id": "2bcd3452e2dfdb351e0a799f",
@@ -87,7 +51,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 182
+    "registrations_count": 204
   },
   {
     "id": "068363aa6eaa3d1a8303256b",
@@ -105,7 +69,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 247
+    "registrations_count": 262
   },
   {
     "id": "e9e92f3f495c97a548df54b0",
@@ -123,7 +87,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 140
+    "registrations_count": 144
   },
   {
     "id": "2d489e68f6088ec2b2e297f7",
@@ -139,7 +103,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 99
+    "registrations_count": 105
   },
   {
     "id": "d3fb2372c50726b72587bcca",
@@ -157,7 +121,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 176
+    "registrations_count": 195
   },
   {
     "id": "153cc158b9c0badd31e63eef",
@@ -174,7 +138,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 201
+    "registrations_count": 205
   },
   {
     "id": "d8a189fdd65667bca286560a",
@@ -192,7 +156,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1575
+    "registrations_count": 1646
   },
   {
     "id": "af8af0b8b82c70cde8a12578",
@@ -210,7 +174,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 583
+    "registrations_count": 594
   },
   {
     "id": "7e7adbf9c70dac32fec39054",
@@ -228,7 +192,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 161
+    "registrations_count": 198
   },
   {
     "id": "df76a8933bdc93a2a6a2b2fc",
@@ -246,7 +210,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 3
+    "registrations_count": 9
   },
   {
     "id": "01fcc16258c2b86e31e032ca",
@@ -264,7 +228,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 31
+    "registrations_count": 76
   },
   {
     "id": "e64acee44df2751717dee05a",
@@ -282,7 +246,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 70
+    "registrations_count": 77
   },
   {
     "id": "200ecd2cd8a2dfd38ee490ec",
@@ -300,7 +264,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 208
+    "registrations_count": 225
   },
   {
     "id": "3b672d7a952459b006c20fff",
@@ -318,7 +282,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 181
+    "registrations_count": 202
   },
   {
     "id": "c5d04e3c1adc0f703658b5b2",
@@ -336,7 +300,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 449
+    "registrations_count": 469
   },
   {
     "id": "c4c248f18c0d1c353540815a",
@@ -372,7 +336,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 9924
+    "registrations_count": 10322
   },
   {
     "id": "fb6be0ee02777f466cd40a93",
@@ -390,7 +354,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 6311
+    "registrations_count": 6679
   },
   {
     "id": "853d33b08300212e67e08319",
@@ -406,7 +370,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 178
+    "registrations_count": 194
   },
   {
     "id": "6c2a932440a42807ba95f6bd",
@@ -424,7 +388,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 208
+    "registrations_count": 237
   },
   {
     "id": "d6bca307c5772604863fad51",
@@ -442,7 +406,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 589
+    "registrations_count": 595
   },
   {
     "id": "c81a6b7044d0b579a4dc4998",
@@ -460,7 +424,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1359
+    "registrations_count": 1379
   },
   {
     "id": "e320662f94c4b376e63bb4ab",
@@ -496,7 +460,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 208
+    "registrations_count": 230
   },
   {
     "id": "0978690b866b2d74fc6057d2",
@@ -512,7 +476,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1202
+    "registrations_count": 1278
   },
   {
     "id": "e77bb013b884f3b97889dde7",
@@ -530,7 +494,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 4723
+    "registrations_count": 4882
   },
   {
     "id": "6d9fa3c5a52040263af2038b",
@@ -548,7 +512,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 61
+    "registrations_count": 97
   },
   {
     "id": "b456a0d1f9bca3e1506c3d18",
@@ -566,7 +530,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 884
+    "registrations_count": 912
   },
   {
     "id": "c9c679f3f56a24cc7f2cd285",
@@ -584,7 +548,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 0
+    "registrations_count": 1
   },
   {
     "id": "f16cbe89f1edd11a0efb8db4",
@@ -602,7 +566,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 211
+    "registrations_count": 215
   },
   {
     "id": "dbe61505cd450e598c45fd31",
@@ -620,7 +584,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 100
+    "registrations_count": 109
   },
   {
     "id": "86e2ffb7ccaee0e7d39d9f5c",
@@ -638,7 +602,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 573
+    "registrations_count": 641
   },
   {
     "id": "40dc9066b27d68392ee3e4ca",
@@ -656,7 +620,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 8897
+    "registrations_count": 9269
   },
   {
     "id": "cc044232c0b15cb5fdb67a10",
@@ -674,7 +638,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 127
+    "registrations_count": 130
   },
   {
     "id": "bedf7ca460e74c2eb6e18d27",
@@ -692,7 +656,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 24
+    "registrations_count": 26
   },
   {
     "id": "a2557a7636347a1956e64c4e",
@@ -710,7 +674,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 27
+    "registrations_count": 35
   },
   {
     "id": "75a228e19f6465ddb7ef5540",
@@ -728,7 +692,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 176
+    "registrations_count": 183
   },
   {
     "id": "a0a39bf39fa006eff9b5f7ef",
@@ -745,7 +709,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 9
+    "registrations_count": 13
   },
   {
     "id": "b077edf9c02bf492199b158e",
@@ -763,7 +727,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 555
+    "registrations_count": 591
   },
   {
     "id": "2f8dc11c8c9aedfa43715918",
@@ -781,7 +745,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 3
+    "registrations_count": 4
   },
   {
     "id": "dc8d19f0f83559a380d3c345",
@@ -799,7 +763,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 2220
+    "registrations_count": 2295
   },
   {
     "id": "73184ac972f485c27a98966f",
@@ -817,7 +781,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 75
+    "registrations_count": 78
   },
   {
     "id": "70217f38fb6b1abf84cd5d0c",
@@ -835,7 +799,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 442
+    "registrations_count": 450
   },
   {
     "id": "9124753b17711638cc8cc3c4",
@@ -853,7 +817,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 367
+    "registrations_count": 374
   },
   {
     "id": "a32e3de5fa279f15e1851c84",
@@ -871,7 +835,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 17
+    "registrations_count": 24
   },
   {
     "id": "26b6e62aa4fcc75aece44201",
@@ -889,7 +853,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 118
+    "registrations_count": 128
   },
   {
     "id": "2cd1a72cc4ce08af2a9ebe93",
@@ -907,7 +871,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 146
+    "registrations_count": 159
   },
   {
     "id": "2e4ea50cea7dfdc67b36170e",
@@ -925,7 +889,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 203
+    "registrations_count": 216
   },
   {
     "id": "9cff894daed9fb5865810305",
@@ -943,7 +907,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 689
+    "registrations_count": 710
   },
   {
     "id": "4485a6e007f3bf9e1879b803",
@@ -961,7 +925,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 51
+    "registrations_count": 58
   },
   {
     "id": "03aed8b5408dae13fc9f5d83",
@@ -979,7 +943,25 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 79
+    "registrations_count": 84
+  },
+  {
+    "id": "5a5a66a36e50f79451c1f17f",
+    "title": "Devsprint",
+    "organizer": "devharbour",
+    "url": "https://devsprint.devpost.com",
+    "start": "2027-02-07",
+    "deadline": "2027-02-27",
+    "prize": "₹ 0",
+    "themes": [
+      "Beginner Friendly",
+      "Open Ended",
+      "Web"
+    ],
+    "format": "online",
+    "source": "Devpost",
+    "open_state": "upcoming",
+    "registrations_count": 1
   },
   {
     "id": "8ddf3ea32e094c1751835c7c",
@@ -997,7 +979,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 48
+    "registrations_count": 52
   },
   {
     "id": "2d7f6f88850c2425c91717bb",
@@ -1033,7 +1015,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 2744
+    "registrations_count": 2990
   },
   {
     "id": "60815a2431dc3052aaeccbc3",
@@ -1051,7 +1033,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 239
+    "registrations_count": 245
   },
   {
     "id": "aacc2812b827f1ce5f319fe6",
@@ -1067,7 +1049,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 9
+    "registrations_count": 11
   },
   {
     "id": "914353ec8a314f7f9587b2f6",
@@ -1085,7 +1067,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 221
+    "registrations_count": 231
   },
   {
     "id": "c0c72b7f5fb97cffff4ae887",
@@ -1101,7 +1083,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 460
+    "registrations_count": 499
   },
   {
     "id": "49fe87b87385583ff2f03a1a",
@@ -1136,7 +1118,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 20
+    "registrations_count": 22
   },
   {
     "id": "209b5bca556f161667091cb7",
@@ -1172,7 +1154,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 7
+    "registrations_count": 8
   },
   {
     "id": "7df605e708b13fac1945587a",
@@ -1190,7 +1172,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 77
+    "registrations_count": 78
   },
   {
     "id": "241bfb5672d86ece4d04dac4",
@@ -1208,7 +1190,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 1
+    "registrations_count": 2
   },
   {
     "id": "cd936ba2c4550550ed860f77",
@@ -1226,7 +1208,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 16
+    "registrations_count": 17
   },
   {
     "id": "b3c2ca9e06559c2b2d0fda69",
@@ -1244,6 +1226,6 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 134
+    "registrations_count": 135
   }
 ]
