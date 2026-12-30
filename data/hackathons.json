@@ -1,41 +1,5 @@
 [
   {
-    "id": "f74a5b9aa256b89f4dee1650",
-    "title": "ConstructEd 2026",
-    "organizer": "LeapOn",
-    "url": "https://constructed-2026.devpost.com",
-    "start": "2026-12-08",
-    "deadline": "2026-12-29",
-    "prize": "$500",
-    "themes": [
-      "Education",
-      "Machine Learning/AI",
-      "Open Ended"
-    ],
-    "format": "online",
-    "source": "Devpost",
-    "open_state": "open",
-    "registrations_count": 1027
-  },
-  {
-    "id": "193abe8a96a92f96cbbaabf9",
-    "title": "Dev Winter of Creativity",
-    "organizer": "Hackspire AI",
-    "url": "https://devwoc.devpost.com",
-    "start": "2026-12-02",
-    "deadline": "2026-12-29",
-    "prize": "$0",
-    "themes": [
-      "Enterprise",
-      "Low/No Code",
-      "Productivity"
-    ],
-    "format": "online",
-    "source": "Devpost",
-    "open_state": "open",
-    "registrations_count": 324
-  },
-  {
     "id": "2bcd3452e2dfdb351e0a799f",
     "title": "CrackleHacks",
     "organizer": "Hyperlattice",
@@ -51,7 +15,25 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 204
+    "registrations_count": 231
+  },
+  {
+    "id": "193abe8a96a92f96cbbaabf9",
+    "title": "Dev Winter of Creativity",
+    "organizer": "Hackspire AI",
+    "url": "https://devwoc.devpost.com",
+    "start": "2026-12-02",
+    "deadline": "2026-12-30",
+    "prize": "$0",
+    "themes": [
+      "Enterprise",
+      "Low/No Code",
+      "Productivity"
+    ],
+    "format": "online",
+    "source": "Devpost",
+    "open_state": "open",
+    "registrations_count": 344
   },
   {
     "id": "068363aa6eaa3d1a8303256b",
@@ -69,7 +51,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 262
+    "registrations_count": 285
   },
   {
     "id": "e9e92f3f495c97a548df54b0",
@@ -103,7 +85,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 105
+    "registrations_count": 114
   },
   {
     "id": "d3fb2372c50726b72587bcca",
@@ -121,7 +103,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 195
+    "registrations_count": 209
   },
   {
     "id": "153cc158b9c0badd31e63eef",
@@ -138,7 +120,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 205
+    "registrations_count": 210
   },
   {
     "id": "d8a189fdd65667bca286560a",
@@ -156,7 +138,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1646
+    "registrations_count": 1741
   },
   {
     "id": "af8af0b8b82c70cde8a12578",
@@ -174,7 +156,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 594
+    "registrations_count": 600
   },
   {
     "id": "7e7adbf9c70dac32fec39054",
@@ -192,7 +174,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 198
+    "registrations_count": 227
   },
   {
     "id": "df76a8933bdc93a2a6a2b2fc",
@@ -210,7 +192,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 9
+    "registrations_count": 19
   },
   {
     "id": "01fcc16258c2b86e31e032ca",
@@ -228,7 +210,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 76
+    "registrations_count": 90
   },
   {
     "id": "e64acee44df2751717dee05a",
@@ -246,7 +228,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 77
+    "registrations_count": 89
   },
   {
     "id": "200ecd2cd8a2dfd38ee490ec",
@@ -264,7 +246,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 225
+    "registrations_count": 236
   },
   {
     "id": "3b672d7a952459b006c20fff",
@@ -282,7 +264,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 202
+    "registrations_count": 220
   },
   {
     "id": "c5d04e3c1adc0f703658b5b2",
@@ -300,25 +282,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 469
-  },
-  {
-    "id": "c4c248f18c0d1c353540815a",
-    "title": "LyfeHacks 2027",
-    "organizer": "Nerds Room Singapore",
-    "url": "https://lyfehacks.devpost.com",
-    "start": "2027-01-08",
-    "deadline": "2027-01-10",
-    "prize": "$0",
-    "themes": [
-      "Beginner Friendly",
-      "Design",
-      "Lifehacks"
-    ],
-    "format": "online",
-    "source": "Devpost",
-    "open_state": "upcoming",
-    "registrations_count": 16
+    "registrations_count": 481
   },
   {
     "id": "7bf233dadd6c02c3e738e8e3",
@@ -336,7 +300,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 10322
+    "registrations_count": 10653
   },
   {
     "id": "fb6be0ee02777f466cd40a93",
@@ -354,7 +318,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 6679
+    "registrations_count": 6996
   },
   {
     "id": "853d33b08300212e67e08319",
@@ -370,7 +334,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 194
+    "registrations_count": 209
   },
   {
     "id": "6c2a932440a42807ba95f6bd",
@@ -388,7 +352,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 237
+    "registrations_count": 258
   },
   {
     "id": "d6bca307c5772604863fad51",
@@ -406,7 +370,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 595
+    "registrations_count": 600
   },
   {
     "id": "c81a6b7044d0b579a4dc4998",
@@ -424,7 +388,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1379
+    "registrations_count": 1392
   },
   {
     "id": "e320662f94c4b376e63bb4ab",
@@ -442,7 +406,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 17
+    "registrations_count": 18
   },
   {
     "id": "3171d83af557d73268dd942e",
@@ -460,7 +424,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 230
+    "registrations_count": 259
   },
   {
     "id": "0978690b866b2d74fc6057d2",
@@ -476,7 +440,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1278
+    "registrations_count": 1340
   },
   {
     "id": "e77bb013b884f3b97889dde7",
@@ -494,7 +458,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 4882
+    "registrations_count": 5009
   },
   {
     "id": "6d9fa3c5a52040263af2038b",
@@ -512,7 +476,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 97
+    "registrations_count": 120
   },
   {
     "id": "b456a0d1f9bca3e1506c3d18",
@@ -530,7 +494,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 912
+    "registrations_count": 945
   },
   {
     "id": "c9c679f3f56a24cc7f2cd285",
@@ -566,7 +530,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 215
+    "registrations_count": 218
   },
   {
     "id": "dbe61505cd450e598c45fd31",
@@ -584,7 +548,25 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 109
+    "registrations_count": 120
+  },
+  {
+    "id": "c4c248f18c0d1c353540815a",
+    "title": "LyfeHacks 2027",
+    "organizer": "Nerds Room Singapore",
+    "url": "https://lyfehacks.devpost.com",
+    "start": "2027-01-22",
+    "deadline": "2027-01-24",
+    "prize": "$0",
+    "themes": [
+      "Beginner Friendly",
+      "Design",
+      "Lifehacks"
+    ],
+    "format": "online",
+    "source": "Devpost",
+    "open_state": "upcoming",
+    "registrations_count": 18
   },
   {
     "id": "86e2ffb7ccaee0e7d39d9f5c",
@@ -602,7 +584,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 641
+    "registrations_count": 688
   },
   {
     "id": "40dc9066b27d68392ee3e4ca",
@@ -620,7 +602,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 9269
+    "registrations_count": 9603
   },
   {
     "id": "cc044232c0b15cb5fdb67a10",
@@ -638,7 +620,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 130
+    "registrations_count": 133
   },
   {
     "id": "bedf7ca460e74c2eb6e18d27",
@@ -656,7 +638,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 26
+    "registrations_count": 33
   },
   {
     "id": "a2557a7636347a1956e64c4e",
@@ -674,7 +656,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 35
+    "registrations_count": 41
   },
   {
     "id": "75a228e19f6465ddb7ef5540",
@@ -692,7 +674,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 183
+    "registrations_count": 191
   },
   {
     "id": "a0a39bf39fa006eff9b5f7ef",
@@ -709,7 +691,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 13
+    "registrations_count": 15
   },
   {
     "id": "b077edf9c02bf492199b158e",
@@ -727,7 +709,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 591
+    "registrations_count": 627
   },
   {
     "id": "2f8dc11c8c9aedfa43715918",
@@ -745,7 +727,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 4
+    "registrations_count": 6
   },
   {
     "id": "dc8d19f0f83559a380d3c345",
@@ -763,7 +745,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 2295
+    "registrations_count": 2363
   },
   {
     "id": "73184ac972f485c27a98966f",
@@ -781,7 +763,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 78
+    "registrations_count": 88
   },
   {
     "id": "70217f38fb6b1abf84cd5d0c",
@@ -799,7 +781,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 450
+    "registrations_count": 457
   },
   {
     "id": "9124753b17711638cc8cc3c4",
@@ -817,7 +799,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 374
+    "registrations_count": 377
   },
   {
     "id": "a32e3de5fa279f15e1851c84",
@@ -835,7 +817,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 24
+    "registrations_count": 29
   },
   {
     "id": "26b6e62aa4fcc75aece44201",
@@ -853,7 +835,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 128
+    "registrations_count": 134
   },
   {
     "id": "2cd1a72cc4ce08af2a9ebe93",
@@ -862,7 +844,7 @@
     "url": "https://burhacks.devpost.com",
     "start": "2027-02-05",
     "deadline": "2027-02-12",
-    "prize": "$4,590",
+    "prize": "$0",
     "themes": [
       "AR/VR",
       "Machine Learning/AI",
@@ -871,7 +853,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 159
+    "registrations_count": 168
   },
   {
     "id": "2e4ea50cea7dfdc67b36170e",
@@ -889,7 +871,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 216
+    "registrations_count": 228
   },
   {
     "id": "9cff894daed9fb5865810305",
@@ -907,7 +889,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 710
+    "registrations_count": 735
   },
   {
     "id": "4485a6e007f3bf9e1879b803",
@@ -925,7 +907,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 58
+    "registrations_count": 59
   },
   {
     "id": "03aed8b5408dae13fc9f5d83",
@@ -943,7 +925,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 84
+    "registrations_count": 89
   },
   {
     "id": "5a5a66a36e50f79451c1f17f",
@@ -961,7 +943,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 1
+    "registrations_count": 4
   },
   {
     "id": "8ddf3ea32e094c1751835c7c",
@@ -979,7 +961,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 52
+    "registrations_count": 54
   },
   {
     "id": "2d7f6f88850c2425c91717bb",
@@ -997,7 +979,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 35
+    "registrations_count": 36
   },
   {
     "id": "0c145b7f5eee967b058cd3c6",
@@ -1015,7 +997,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 2990
+    "registrations_count": 3148
   },
   {
     "id": "60815a2431dc3052aaeccbc3",
@@ -1033,7 +1015,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 245
+    "registrations_count": 254
   },
   {
     "id": "aacc2812b827f1ce5f319fe6",
@@ -1049,7 +1031,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 11
+    "registrations_count": 13
   },
   {
     "id": "914353ec8a314f7f9587b2f6",
@@ -1067,7 +1049,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 231
+    "registrations_count": 244
   },
   {
     "id": "c0c72b7f5fb97cffff4ae887",
@@ -1083,7 +1065,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 499
+    "registrations_count": 527
   },
   {
     "id": "49fe87b87385583ff2f03a1a",
@@ -1100,7 +1082,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 4
+    "registrations_count": 5
   },
   {
     "id": "162f771a0ecede504d1539fd",
@@ -1118,7 +1100,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 22
+    "registrations_count": 27
   },
   {
     "id": "209b5bca556f161667091cb7",
@@ -1136,7 +1118,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 45
+    "registrations_count": 47
   },
   {
     "id": "2f12a8302336de4c7d067922",
@@ -1172,7 +1154,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 78
+    "registrations_count": 80
   },
   {
     "id": "241bfb5672d86ece4d04dac4",
@@ -1208,7 +1190,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 17
+    "registrations_count": 20
   },
   {
     "id": "b3c2ca9e06559c2b2d0fda69",
