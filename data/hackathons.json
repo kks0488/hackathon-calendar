@@ -1,59 +1,5 @@
 [
   {
-    "id": "2bcd3452e2dfdb351e0a799f",
-    "title": "CrackleHacks",
-    "organizer": "Hyperlattice",
-    "url": "https://cracklehacks.devpost.com",
-    "start": "2026-12-20",
-    "deadline": "2026-12-30",
-    "prize": "$335",
-    "themes": [
-      "Education",
-      "Gaming",
-      "Web"
-    ],
-    "format": "online",
-    "source": "Devpost",
-    "open_state": "open",
-    "registrations_count": 231
-  },
-  {
-    "id": "193abe8a96a92f96cbbaabf9",
-    "title": "Dev Winter of Creativity",
-    "organizer": "Hackspire AI",
-    "url": "https://devwoc.devpost.com",
-    "start": "2026-12-02",
-    "deadline": "2026-12-30",
-    "prize": "$0",
-    "themes": [
-      "Enterprise",
-      "Low/No Code",
-      "Productivity"
-    ],
-    "format": "online",
-    "source": "Devpost",
-    "open_state": "open",
-    "registrations_count": 344
-  },
-  {
-    "id": "068363aa6eaa3d1a8303256b",
-    "title": "NeuroQuest - Exploring the Science of the Mind",
-    "organizer": "GlobalInnovationLeague",
-    "url": "https://neuro-quest.devpost.com",
-    "start": "2026-12-05",
-    "deadline": "2026-12-30",
-    "prize": "$0",
-    "themes": [
-      "Beginner Friendly",
-      "Health",
-      "Machine Learning/AI"
-    ],
-    "format": "online",
-    "source": "Devpost",
-    "open_state": "open",
-    "registrations_count": 285
-  },
-  {
     "id": "e9e92f3f495c97a548df54b0",
     "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
     "organizer": "COLORSTACKatFIU",
@@ -69,7 +15,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 144
+    "registrations_count": 149
   },
   {
     "id": "2d489e68f6088ec2b2e297f7",
@@ -85,7 +31,25 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 114
+    "registrations_count": 121
+  },
+  {
+    "id": "193abe8a96a92f96cbbaabf9",
+    "title": "Dev Winter of Creativity",
+    "organizer": "Hackspire AI",
+    "url": "https://devwoc.devpost.com",
+    "start": "2026-12-02",
+    "deadline": "2026-12-31",
+    "prize": "$0",
+    "themes": [
+      "Enterprise",
+      "Low/No Code",
+      "Productivity"
+    ],
+    "format": "online",
+    "source": "Devpost",
+    "open_state": "open",
+    "registrations_count": 365
   },
   {
     "id": "d3fb2372c50726b72587bcca",
@@ -103,7 +67,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 209
+    "registrations_count": 220
   },
   {
     "id": "153cc158b9c0badd31e63eef",
@@ -120,7 +84,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 210
+    "registrations_count": 217
   },
   {
     "id": "d8a189fdd65667bca286560a",
@@ -129,7 +93,7 @@
     "url": "https://zyrelyx-global-ai-hackathon.devpost.com",
     "start": "2026-12-01",
     "deadline": "2026-12-31",
-    "prize": "$15,000",
+    "prize": "$14,375",
     "themes": [
       "Machine Learning/AI",
       "Open Ended",
@@ -138,7 +102,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1741
+    "registrations_count": 1835
   },
   {
     "id": "af8af0b8b82c70cde8a12578",
@@ -156,7 +120,25 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 600
+    "registrations_count": 614
+  },
+  {
+    "id": "2bcd3452e2dfdb351e0a799f",
+    "title": "CrackleHacks",
+    "organizer": "Hyperlattice",
+    "url": "https://cracklehacks.devpost.com",
+    "start": "2026-12-20",
+    "deadline": "2027-01-03",
+    "prize": "$335",
+    "themes": [
+      "Education",
+      "Gaming",
+      "Web"
+    ],
+    "format": "online",
+    "source": "Devpost",
+    "open_state": "open",
+    "registrations_count": 247
   },
   {
     "id": "7e7adbf9c70dac32fec39054",
@@ -174,7 +156,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 227
+    "registrations_count": 265
   },
   {
     "id": "df76a8933bdc93a2a6a2b2fc",
@@ -192,7 +174,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 19
+    "registrations_count": 20
   },
   {
     "id": "01fcc16258c2b86e31e032ca",
@@ -210,7 +192,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 90
+    "registrations_count": 115
   },
   {
     "id": "e64acee44df2751717dee05a",
@@ -228,7 +210,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 89
+    "registrations_count": 103
   },
   {
     "id": "200ecd2cd8a2dfd38ee490ec",
@@ -246,7 +228,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 236
+    "registrations_count": 253
   },
   {
     "id": "3b672d7a952459b006c20fff",
@@ -264,7 +246,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 220
+    "registrations_count": 241
   },
   {
     "id": "c5d04e3c1adc0f703658b5b2",
@@ -282,7 +264,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 481
+    "registrations_count": 498
   },
   {
     "id": "7bf233dadd6c02c3e738e8e3",
@@ -300,7 +282,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 10653
+    "registrations_count": 10996
   },
   {
     "id": "fb6be0ee02777f466cd40a93",
@@ -318,7 +300,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 6996
+    "registrations_count": 7153
   },
   {
     "id": "853d33b08300212e67e08319",
@@ -334,7 +316,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 209
+    "registrations_count": 235
   },
   {
     "id": "6c2a932440a42807ba95f6bd",
@@ -352,7 +334,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 258
+    "registrations_count": 280
   },
   {
     "id": "d6bca307c5772604863fad51",
@@ -370,7 +352,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 600
+    "registrations_count": 604
   },
   {
     "id": "c81a6b7044d0b579a4dc4998",
@@ -388,7 +370,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1392
+    "registrations_count": 1416
   },
   {
     "id": "e320662f94c4b376e63bb4ab",
@@ -397,7 +379,7 @@
     "url": "https://scc-healthcare-hackathon.devpost.com",
     "start": "2027-01-01",
     "deadline": "2027-01-15",
-    "prize": "$0",
+    "prize": "$680",
     "themes": [
       "Beginner Friendly",
       "Health",
@@ -406,7 +388,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 18
+    "registrations_count": 20
   },
   {
     "id": "3171d83af557d73268dd942e",
@@ -424,7 +406,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 259
+    "registrations_count": 289
   },
   {
     "id": "0978690b866b2d74fc6057d2",
@@ -440,7 +422,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 1340
+    "registrations_count": 1402
   },
   {
     "id": "e77bb013b884f3b97889dde7",
@@ -458,7 +440,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 5009
+    "registrations_count": 5131
   },
   {
     "id": "6d9fa3c5a52040263af2038b",
@@ -467,7 +449,7 @@
     "url": "https://neighborhood-hacks-access-27.devpost.com",
     "start": "2027-01-15",
     "deadline": "2027-01-19",
-    "prize": "$67,391",
+    "prize": "$68,651",
     "themes": [
       "Beginner Friendly",
       "Machine Learning/AI",
@@ -476,7 +458,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 120
+    "registrations_count": 142
   },
   {
     "id": "b456a0d1f9bca3e1506c3d18",
@@ -494,7 +476,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 945
+    "registrations_count": 971
   },
   {
     "id": "c9c679f3f56a24cc7f2cd285",
@@ -530,7 +512,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 218
+    "registrations_count": 224
   },
   {
     "id": "dbe61505cd450e598c45fd31",
@@ -548,7 +530,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 120
+    "registrations_count": 134
   },
   {
     "id": "c4c248f18c0d1c353540815a",
@@ -566,7 +548,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 18
+    "registrations_count": 20
   },
   {
     "id": "86e2ffb7ccaee0e7d39d9f5c",
@@ -584,7 +566,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 688
+    "registrations_count": 740
   },
   {
     "id": "40dc9066b27d68392ee3e4ca",
@@ -602,7 +584,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 9603
+    "registrations_count": 9912
   },
   {
     "id": "cc044232c0b15cb5fdb67a10",
@@ -620,7 +602,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 133
+    "registrations_count": 138
   },
   {
     "id": "bedf7ca460e74c2eb6e18d27",
@@ -638,7 +620,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 33
+    "registrations_count": 38
   },
   {
     "id": "a2557a7636347a1956e64c4e",
@@ -656,7 +638,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 41
+    "registrations_count": 43
   },
   {
     "id": "75a228e19f6465ddb7ef5540",
@@ -674,7 +656,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 191
+    "registrations_count": 199
   },
   {
     "id": "a0a39bf39fa006eff9b5f7ef",
@@ -691,7 +673,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 15
+    "registrations_count": 16
   },
   {
     "id": "b077edf9c02bf492199b158e",
@@ -709,7 +691,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 627
+    "registrations_count": 680
   },
   {
     "id": "2f8dc11c8c9aedfa43715918",
@@ -727,7 +709,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 6
+    "registrations_count": 7
   },
   {
     "id": "dc8d19f0f83559a380d3c345",
@@ -745,7 +727,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 2363
+    "registrations_count": 2412
   },
   {
     "id": "73184ac972f485c27a98966f",
@@ -754,7 +736,7 @@
     "url": "https://students-in-ai-build-challenge.devpost.com",
     "start": "2027-01-09",
     "deadline": "2027-02-01",
-    "prize": "$0",
+    "prize": "$73,026",
     "themes": [
       "Beginner Friendly",
       "Machine Learning/AI",
@@ -763,7 +745,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 88
+    "registrations_count": 108
   },
   {
     "id": "70217f38fb6b1abf84cd5d0c",
@@ -781,7 +763,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 457
+    "registrations_count": 473
   },
   {
     "id": "9124753b17711638cc8cc3c4",
@@ -799,7 +781,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 377
+    "registrations_count": 382
   },
   {
     "id": "a32e3de5fa279f15e1851c84",
@@ -817,7 +799,25 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 29
+    "registrations_count": 33
+  },
+  {
+    "id": "27b55cab5a779de20f9bd391",
+    "title": "QuantHacks",
+    "organizer": "QuantHacks",
+    "url": "https://quanthacks.devpost.com",
+    "start": "2027-01-10",
+    "deadline": "2027-02-10",
+    "prize": "$5,040",
+    "themes": [
+      "Beginner Friendly",
+      "Fintech",
+      "Machine Learning/AI"
+    ],
+    "format": "online",
+    "source": "Devpost",
+    "open_state": "upcoming",
+    "registrations_count": 16
   },
   {
     "id": "26b6e62aa4fcc75aece44201",
@@ -835,7 +835,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 134
+    "registrations_count": 143
   },
   {
     "id": "2cd1a72cc4ce08af2a9ebe93",
@@ -853,7 +853,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 168
+    "registrations_count": 176
   },
   {
     "id": "2e4ea50cea7dfdc67b36170e",
@@ -871,7 +871,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 228
+    "registrations_count": 239
   },
   {
     "id": "9cff894daed9fb5865810305",
@@ -889,7 +889,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 735
+    "registrations_count": 757
   },
   {
     "id": "4485a6e007f3bf9e1879b803",
@@ -907,7 +907,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 59
+    "registrations_count": 65
   },
   {
     "id": "03aed8b5408dae13fc9f5d83",
@@ -925,7 +925,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 89
+    "registrations_count": 94
   },
   {
     "id": "5a5a66a36e50f79451c1f17f",
@@ -943,7 +943,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 4
+    "registrations_count": 6
   },
   {
     "id": "8ddf3ea32e094c1751835c7c",
@@ -961,7 +961,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 54
+    "registrations_count": 60
   },
   {
     "id": "2d7f6f88850c2425c91717bb",
@@ -979,7 +979,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 36
+    "registrations_count": 37
   },
   {
     "id": "0c145b7f5eee967b058cd3c6",
@@ -997,7 +997,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 3148
+    "registrations_count": 3351
   },
   {
     "id": "60815a2431dc3052aaeccbc3",
@@ -1015,7 +1015,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 254
+    "registrations_count": 261
   },
   {
     "id": "aacc2812b827f1ce5f319fe6",
@@ -1031,7 +1031,25 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 13
+    "registrations_count": 17
+  },
+  {
+    "id": "ba0b6d67f8c327ddb2ec2457",
+    "title": "Marina Winter STEM Challenge 2027",
+    "organizer": "Hack Club Marina Chapter",
+    "url": "https://marina-stem-winter-2027.devpost.com",
+    "start": "2027-01-01",
+    "deadline": "2027-03-20",
+    "prize": "$25",
+    "themes": [
+      "Beginner Friendly",
+      "Design",
+      "Open Ended"
+    ],
+    "format": "online",
+    "source": "Devpost",
+    "open_state": "upcoming",
+    "registrations_count": 4
   },
   {
     "id": "914353ec8a314f7f9587b2f6",
@@ -1049,7 +1067,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 244
+    "registrations_count": 253
   },
   {
     "id": "c0c72b7f5fb97cffff4ae887",
@@ -1065,7 +1083,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 527
+    "registrations_count": 552
   },
   {
     "id": "49fe87b87385583ff2f03a1a",
@@ -1100,7 +1118,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 27
+    "registrations_count": 32
   },
   {
     "id": "209b5bca556f161667091cb7",
@@ -1118,7 +1136,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 47
+    "registrations_count": 48
   },
   {
     "id": "2f12a8302336de4c7d067922",
@@ -1136,7 +1154,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 8
+    "registrations_count": 12
   },
   {
     "id": "7df605e708b13fac1945587a",
@@ -1154,7 +1172,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "open",
-    "registrations_count": 80
+    "registrations_count": 82
   },
   {
     "id": "241bfb5672d86ece4d04dac4",
@@ -1190,7 +1208,7 @@
     "format": "online",
     "source": "Devpost",
     "open_state": "upcoming",
-    "registrations_count": 20
+    "registrations_count": 21
   },
   {
     "id": "b3c2ca9e06559c2b2d0fda69",
