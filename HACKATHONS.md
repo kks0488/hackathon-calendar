@@ -16,7 +16,7 @@
 
 ## 참가 가능 해커톤
 
-> Last updated: 2027-01-01 01:55 UTC
+> Last updated: 2027-01-02 02:00 UTC
 
 온라인 참여가 가능한 행사입니다. 시각이 없는 마감은 출처의 날짜를 그대로 표시합니다.
 MLH는 행사 종료 시각을 마감으로 사용합니다. 참가 자격과 정확한 제출 시각은 행사 링크에서 확인하세요.
@@ -49,6 +49,7 @@ MLH는 행사 종료 시각을 마감으로 사용합니다. 참가 자격과 �
 | [BrewHacks 2027](<https://brewhacks-2027.devpost.com>) | COFFEE at UC Davis | 2027-01-23 (시각 미제공) | $0 | Beginner Friendly, Low/No Code, IoT | Devpost |
 | [Women in Data](<https://women-in-data-2026.devpost.com>) | women in data | 2027-01-23 (시각 미제공) | €500 | Education, Fintech, Machine Learning/AI | Devpost |
 | [CSAIC Hack-AI-Thon](<https://csaic-hackaithon.devpost.com>) | Computer Science and AI Circle @ IISH | 2027-01-24 (시각 미제공) | ₹ 0 | Education, Machine Learning/AI, Social Good | Devpost |
+| [HackEMinds 2027](<https://hackeminds2027.devpost.com>) | MakEMinds | 2027-01-24 (시각 미제공) | $0 | Beginner Friendly, DevOps, Machine Learning/AI | Devpost |
 | [LyfeHacks 2027](<https://lyfehacks.devpost.com>) | Nerds Room Singapore | 2027-01-24 (시각 미제공) | $0 | Beginner Friendly, Design, Lifehacks | Devpost |
 | [Learn AR with SPECS](<https://learn-specs.devpost.com>) | Devpost | 2027-01-25 (시각 미제공) | $2,500 | AR/VR, Machine Learning/AI, Design | Devpost |
 | [Twilio Voice AI Hackathon](<https://twilio.devpost.com>) | Twilio | 2027-01-25 (시각 미제공) | $30,000 | Machine Learning/AI, Communication, Voice skills | Devpost |
